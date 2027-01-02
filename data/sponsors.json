@@ -6,52 +6,58 @@
   "data_license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
   "register_date": "2026-12-31",
   "register_date_display": "31 December 2026",
-  "updated_at": "2027-01-01T15:46:49Z",
+  "updated_at": "2027-01-02T14:25:30Z",
   "fetch_mode": "api",
-  "total_sponsors": 818,
-  "total_open_uk_roles": 6452,
+  "total_sponsors": 841,
+  "total_open_uk_roles": 6562,
   "top_towns": [
     {
       "town": "London",
-      "sponsors": 478,
-      "open_uk_roles": 3307,
+      "sponsors": 497,
+      "open_uk_roles": 3390,
       "town_url": "https://jobsdato.com/visa-sponsors/uk/town/london"
     },
     {
       "town": "Reading",
       "sponsors": 16,
-      "open_uk_roles": 178,
+      "open_uk_roles": 175,
       "town_url": "https://jobsdato.com/visa-sponsors/uk/town/reading"
     },
     {
       "town": "Manchester",
       "sponsors": 15,
-      "open_uk_roles": 49,
+      "open_uk_roles": 51,
       "town_url": "https://jobsdato.com/visa-sponsors/uk/town/manchester"
     },
     {
       "town": "Cambridge",
-      "sponsors": 14,
-      "open_uk_roles": 71,
+      "sponsors": 13,
+      "open_uk_roles": 69,
       "town_url": "https://jobsdato.com/visa-sponsors/uk/town/cambridge"
     },
     {
       "town": "Edinburgh",
-      "sponsors": 9,
-      "open_uk_roles": 31,
+      "sponsors": 10,
+      "open_uk_roles": 32,
       "town_url": "https://jobsdato.com/visa-sponsors/uk/town/edinburgh"
     },
     {
       "town": "Milton Keynes",
-      "sponsors": 8,
-      "open_uk_roles": 53,
+      "sponsors": 9,
+      "open_uk_roles": 61,
       "town_url": "https://jobsdato.com/visa-sponsors/uk/town/milton-keynes"
     },
     {
       "town": "Bristol",
-      "sponsors": 8,
-      "open_uk_roles": 52,
+      "sponsors": 9,
+      "open_uk_roles": 53,
       "town_url": "https://jobsdato.com/visa-sponsors/uk/town/bristol"
+    },
+    {
+      "town": "Birmingham",
+      "sponsors": 6,
+      "open_uk_roles": 76,
+      "town_url": "https://jobsdato.com/visa-sponsors/uk/town/birmingham"
     },
     {
       "town": "Uxbridge",
@@ -60,15 +66,9 @@
       "town_url": "https://jobsdato.com/visa-sponsors/uk/town/uxbridge"
     },
     {
-      "town": "Birmingham",
-      "sponsors": 5,
-      "open_uk_roles": 71,
-      "town_url": "https://jobsdato.com/visa-sponsors/uk/town/birmingham"
-    },
-    {
       "town": "Watford",
       "sponsors": 5,
-      "open_uk_roles": 69,
+      "open_uk_roles": 68,
       "town_url": "https://jobsdato.com/visa-sponsors/uk/town/watford"
     }
   ],
@@ -78,7 +78,7 @@
       "slug": "royal-mail-group-limited",
       "town": "London",
       "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
-      "open_uk_roles": 387,
+      "open_uk_roles": 381,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/royal-mail-group-limited",
       "company_url": "https://jobsdato.com/companies/royal-mail"
     },
@@ -96,7 +96,7 @@
       "slug": "bupa",
       "town": "London",
       "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 131,
+      "open_uk_roles": 135,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/bupa",
       "company_url": "https://jobsdato.com/companies/bupa"
     },
@@ -105,7 +105,7 @@
       "slug": "sanctuary-housing-association",
       "town": "Worcester",
       "routes": "Skilled Worker",
-      "open_uk_roles": 126,
+      "open_uk_roles": 125,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/sanctuary-housing-association",
       "company_url": "https://jobsdato.com/companies/sanctuary-housing-association"
     },
@@ -114,7 +114,7 @@
       "slug": "babcock-international-limited",
       "town": "London",
       "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 116,
+      "open_uk_roles": 107,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/babcock-international-limited",
       "company_url": "https://jobsdato.com/companies/babcock-international"
     },
@@ -123,43 +123,34 @@
       "slug": "spire-healthcare-ltd",
       "town": "London",
       "routes": "Skilled Worker",
-      "open_uk_roles": 101,
+      "open_uk_roles": 98,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/spire-healthcare-ltd",
       "company_url": "https://jobsdato.com/companies/spire-healthcare"
-    },
-    {
-      "name": "Vodafone Limited",
-      "slug": "vodafone-limited",
-      "town": "Newbury",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 92,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/vodafone-limited",
-      "company_url": "https://jobsdato.com/companies/vodafone"
     },
     {
       "name": "Marks and Spencer Group Plc",
       "slug": "marks-and-spencer-group-plc",
       "town": "London",
       "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 89,
+      "open_uk_roles": 90,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/marks-and-spencer-group-plc",
       "company_url": "https://jobsdato.com/companies/marks-spencer"
     },
     {
-      "name": "HOWDEN JOINERY LIMITED",
-      "slug": "howden-joinery-limited",
-      "town": "London",
-      "routes": "Skilled Worker",
-      "open_uk_roles": 82,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/howden-joinery-limited",
-      "company_url": "https://jobsdato.com/companies/howden-joinery"
+      "name": "Vodafone Limited",
+      "slug": "vodafone-limited",
+      "town": "Newbury",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 90,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/vodafone-limited",
+      "company_url": "https://jobsdato.com/companies/vodafone"
     },
     {
       "name": "BT Group",
       "slug": "bt-group",
       "town": "London",
       "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 81,
+      "open_uk_roles": 79,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/bt-group",
       "company_url": "https://jobsdato.com/companies/bt-group"
     },
@@ -171,6 +162,15 @@
       "open_uk_roles": 78,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/atkinsrealis-uk-limited",
       "company_url": "https://jobsdato.com/companies/atkinsrealis"
+    },
+    {
+      "name": "HOWDEN JOINERY LIMITED",
+      "slug": "howden-joinery-limited",
+      "town": "London",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 78,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/howden-joinery-limited",
+      "company_url": "https://jobsdato.com/companies/howden-joinery"
     },
     {
       "name": "Anglian Water Services Ltd",
@@ -218,13 +218,22 @@
       "company_url": "https://jobsdato.com/companies/gsk"
     },
     {
-      "name": "WPP Media UK Limited",
-      "slug": "wpp-media-uk-limited",
-      "town": "London",
-      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
+      "name": "MBDA UK Limited",
+      "slug": "mbda-uk-limited",
+      "town": "Stevenage",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
       "open_uk_roles": 50,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/wpp-media-uk-limited",
-      "company_url": "https://jobsdato.com/companies/wpp-media"
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/mbda-uk-limited",
+      "company_url": "https://jobsdato.com/companies/mbda"
+    },
+    {
+      "name": "WOLSELEY UK LIMITED",
+      "slug": "wolseley-uk-limited",
+      "town": "Warwick",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 50,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/wolseley-uk-limited",
+      "company_url": "https://jobsdato.com/companies/wolseley-uk"
     },
     {
       "name": "BDO LLP",
@@ -236,15 +245,6 @@
       "company_url": "https://jobsdato.com/companies/bdo-1821ad"
     },
     {
-      "name": "MBDA UK Limited",
-      "slug": "mbda-uk-limited",
-      "town": "Stevenage",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 49,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/mbda-uk-limited",
-      "company_url": "https://jobsdato.com/companies/mbda"
-    },
-    {
       "name": "Stagecoach Holdings Limited",
       "slug": "stagecoach-holdings-limited",
       "town": "Perth",
@@ -254,13 +254,22 @@
       "company_url": "https://jobsdato.com/companies/stagecoach"
     },
     {
-      "name": "WOLSELEY UK LIMITED",
-      "slug": "wolseley-uk-limited",
-      "town": "Warwick",
-      "routes": "Skilled Worker",
-      "open_uk_roles": 49,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/wolseley-uk-limited",
-      "company_url": "https://jobsdato.com/companies/wolseley-uk"
+      "name": "Leonardo UK Ltd",
+      "slug": "leonardo-uk-ltd",
+      "town": "Basildon",
+      "routes": "Global Business Mobility: Secondment Worker; Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 48,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/leonardo-uk-ltd",
+      "company_url": "https://jobsdato.com/companies/leonardo"
+    },
+    {
+      "name": "WPP Media UK Limited",
+      "slug": "wpp-media-uk-limited",
+      "town": "London",
+      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
+      "open_uk_roles": 48,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/wpp-media-uk-limited",
+      "company_url": "https://jobsdato.com/companies/wpp-media"
     },
     {
       "name": "Jones Lang LaSalle Limited",
@@ -279,15 +288,6 @@
       "open_uk_roles": 47,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/kainos-software-ltd",
       "company_url": "https://jobsdato.com/companies/kainos"
-    },
-    {
-      "name": "Leonardo UK Ltd",
-      "slug": "leonardo-uk-ltd",
-      "town": "Basildon",
-      "routes": "Global Business Mobility: Secondment Worker; Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 47,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/leonardo-uk-ltd",
-      "company_url": "https://jobsdato.com/companies/leonardo"
     },
     {
       "name": "Thales UK Limited",
@@ -317,6 +317,15 @@
       "company_url": "https://jobsdato.com/companies/university-of-birmingham"
     },
     {
+      "name": "Veolia ES (UK) Ltd",
+      "slug": "veolia-es-uk-ltd",
+      "town": "Cannock",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 44,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/veolia-es-uk-ltd",
+      "company_url": "https://jobsdato.com/companies/veolia-es"
+    },
+    {
       "name": "Ramsay Health Care UK",
       "slug": "ramsay-health-care-uk",
       "town": "Bedford",
@@ -324,15 +333,6 @@
       "open_uk_roles": 43,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/ramsay-health-care-uk",
       "company_url": "https://jobsdato.com/companies/ramsay-health-care"
-    },
-    {
-      "name": "Veolia ES (UK) Ltd",
-      "slug": "veolia-es-uk-ltd",
-      "town": "Cannock",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 43,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/veolia-es-uk-ltd",
-      "company_url": "https://jobsdato.com/companies/veolia-es"
     },
     {
       "name": "Pret a Manger (Europe) Limited",
@@ -344,15 +344,6 @@
       "company_url": "https://jobsdato.com/companies/pret-a-manger"
     },
     {
-      "name": "Medivet Group Limited",
-      "slug": "medivet-group-limited",
-      "town": "Watford",
-      "routes": "Skilled Worker",
-      "open_uk_roles": 39,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/medivet-group-limited",
-      "company_url": "https://jobsdato.com/companies/medivet"
-    },
-    {
       "name": "Mears Group PLC",
       "slug": "mears-group-plc",
       "town": "Gloucester",
@@ -360,6 +351,15 @@
       "open_uk_roles": 38,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/mears-group-plc",
       "company_url": "https://jobsdato.com/companies/mears"
+    },
+    {
+      "name": "Medivet Group Limited",
+      "slug": "medivet-group-limited",
+      "town": "Watford",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 38,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/medivet-group-limited",
+      "company_url": "https://jobsdato.com/companies/medivet"
     },
     {
       "name": "Newcastle University",
@@ -375,18 +375,18 @@
       "slug": "united-utilities-plc",
       "town": "Warrington",
       "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 35,
+      "open_uk_roles": 34,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/united-utilities-plc",
       "company_url": "https://jobsdato.com/companies/united-utilities"
     },
     {
-      "name": "Nebius UK Ltd",
-      "slug": "nebius-uk-ltd",
-      "town": "London",
-      "routes": "Skilled Worker",
+      "name": "AstraZeneca UK Limited",
+      "slug": "astrazeneca-uk-limited",
+      "town": "Cambridge",
+      "routes": "Global Business Mobility: Graduate Trainee; Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
       "open_uk_roles": 33,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/nebius-uk-ltd",
-      "company_url": "https://jobsdato.com/companies/nebius"
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/astrazeneca-uk-limited",
+      "company_url": "https://jobsdato.com/companies/astrazeneca"
     },
     {
       "name": "Rolls-Royce SMR Limited",
@@ -398,22 +398,13 @@
       "company_url": "https://jobsdato.com/companies/rolls-royce-smr"
     },
     {
-      "name": "AstraZeneca UK Limited",
-      "slug": "astrazeneca-uk-limited",
-      "town": "Cambridge",
-      "routes": "Global Business Mobility: Graduate Trainee; Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 32,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/astrazeneca-uk-limited",
-      "company_url": "https://jobsdato.com/companies/astrazeneca"
-    },
-    {
-      "name": "Severn Trent",
-      "slug": "severn-trent",
-      "town": "Coventry",
+      "name": "Nebius UK Ltd",
+      "slug": "nebius-uk-ltd",
+      "town": "London",
       "routes": "Skilled Worker",
       "open_uk_roles": 32,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/severn-trent",
-      "company_url": "https://jobsdato.com/companies/severn-trent"
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/nebius-uk-ltd",
+      "company_url": "https://jobsdato.com/companies/nebius"
     },
     {
       "name": "Sky UK Limited",
@@ -425,15 +416,6 @@
       "company_url": "https://jobsdato.com/companies/sky"
     },
     {
-      "name": "THE RIVERSIDE GROUP LTD",
-      "slug": "the-riverside-group-ltd",
-      "town": "Liverpool",
-      "routes": "Skilled Worker",
-      "open_uk_roles": 32,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/the-riverside-group-ltd",
-      "company_url": "https://jobsdato.com/companies/riverside-group"
-    },
-    {
       "name": "Bank of New York Mellon",
       "slug": "bank-of-new-york-mellon",
       "town": "London",
@@ -441,15 +423,6 @@
       "open_uk_roles": 31,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/bank-of-new-york-mellon",
       "company_url": "https://jobsdato.com/companies/bank-of-new-york-mellon"
-    },
-    {
-      "name": "Civil Aviation Authority",
-      "slug": "civil-aviation-authority",
-      "town": "Crawley",
-      "routes": "Skilled Worker",
-      "open_uk_roles": 31,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/civil-aviation-authority",
-      "company_url": "https://jobsdato.com/companies/civil-aviation-authority"
     },
     {
       "name": "Galliford Try Plc",
@@ -470,6 +443,42 @@
       "company_url": "https://jobsdato.com/companies/global-payments"
     },
     {
+      "name": "Monzo Bank Ltd",
+      "slug": "monzo-bank-ltd",
+      "town": "London",
+      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
+      "open_uk_roles": 31,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/monzo-bank-ltd",
+      "company_url": "https://jobsdato.com/companies/monzo"
+    },
+    {
+      "name": "Severn Trent",
+      "slug": "severn-trent",
+      "town": "Coventry",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 31,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/severn-trent",
+      "company_url": "https://jobsdato.com/companies/severn-trent"
+    },
+    {
+      "name": "THE RIVERSIDE GROUP LTD",
+      "slug": "the-riverside-group-ltd",
+      "town": "Liverpool",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 31,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/the-riverside-group-ltd",
+      "company_url": "https://jobsdato.com/companies/riverside-group"
+    },
+    {
+      "name": "Civil Aviation Authority",
+      "slug": "civil-aviation-authority",
+      "town": "Crawley",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 30,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/civil-aviation-authority",
+      "company_url": "https://jobsdato.com/companies/civil-aviation-authority"
+    },
+    {
       "name": "M & G PlC",
       "slug": "m-g-plc",
       "town": "London",
@@ -479,24 +488,6 @@
       "company_url": "https://jobsdato.com/companies/m-g"
     },
     {
-      "name": "Pennon Group",
-      "slug": "pennon-group",
-      "town": "Exeter",
-      "routes": "Skilled Worker",
-      "open_uk_roles": 30,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/pennon-group",
-      "company_url": "https://jobsdato.com/companies/pennon"
-    },
-    {
-      "name": "Computacenter (UK) Ltd",
-      "slug": "computacenter-uk-ltd",
-      "town": "Hatfield",
-      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
-      "open_uk_roles": 29,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/computacenter-uk-ltd",
-      "company_url": "https://jobsdato.com/companies/computacenter"
-    },
-    {
       "name": "IQVIA Limited",
       "slug": "iqvia-limited",
       "town": "Reading",
@@ -504,15 +495,6 @@
       "open_uk_roles": 29,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/iqvia-limited",
       "company_url": "https://jobsdato.com/companies/iqvia"
-    },
-    {
-      "name": "Microsoft Limited",
-      "slug": "microsoft-limited",
-      "town": "Reading",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 29,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/microsoft-limited",
-      "company_url": "https://jobsdato.com/companies/microsoft"
     },
     {
       "name": "RELX (UK) Limited",
@@ -537,9 +519,36 @@
       "slug": "live-nation-limited",
       "town": "London",
       "routes": "Creative Worker",
-      "open_uk_roles": 27,
+      "open_uk_roles": 28,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/live-nation-limited",
       "company_url": "https://jobsdato.com/companies/live-nation"
+    },
+    {
+      "name": "Microsoft Limited",
+      "slug": "microsoft-limited",
+      "town": "Reading",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 28,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/microsoft-limited",
+      "company_url": "https://jobsdato.com/companies/microsoft"
+    },
+    {
+      "name": "Computacenter (UK) Ltd",
+      "slug": "computacenter-uk-ltd",
+      "town": "Hatfield",
+      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
+      "open_uk_roles": 27,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/computacenter-uk-ltd",
+      "company_url": "https://jobsdato.com/companies/computacenter"
+    },
+    {
+      "name": "Pennon Group",
+      "slug": "pennon-group",
+      "town": "Exeter",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 27,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/pennon-group",
+      "company_url": "https://jobsdato.com/companies/pennon"
     },
     {
       "name": "Santander UK PLC",
@@ -569,15 +578,6 @@
       "company_url": "https://jobsdato.com/companies/centrica"
     },
     {
-      "name": "Gartner UK Limited",
-      "slug": "gartner-uk-limited",
-      "town": "Egham",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 23,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/gartner-uk-limited",
-      "company_url": "https://jobsdato.com/companies/gartner"
-    },
-    {
       "name": "National Gas Transmission plc",
       "slug": "national-gas-transmission-plc",
       "town": "Warwick",
@@ -596,13 +596,13 @@
       "company_url": "https://jobsdato.com/companies/warburtons"
     },
     {
-      "name": "Arcadis LLP",
-      "slug": "arcadis-llp",
-      "town": "London",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Global Business Mobility: Graduate Trainee; Skilled Worker",
+      "name": "Gartner UK Limited",
+      "slug": "gartner-uk-limited",
+      "town": "Egham",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
       "open_uk_roles": 22,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/arcadis-llp",
-      "company_url": "https://jobsdato.com/companies/arcadis"
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/gartner-uk-limited",
+      "company_url": "https://jobsdato.com/companies/gartner"
     },
     {
       "name": "Motorola Solutions UK Limited",
@@ -621,6 +621,15 @@
       "open_uk_roles": 22,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/oracle-corporation-uk-limited",
       "company_url": "https://jobsdato.com/companies/oracle"
+    },
+    {
+      "name": "Arcadis LLP",
+      "slug": "arcadis-llp",
+      "town": "London",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Global Business Mobility: Graduate Trainee; Skilled Worker",
+      "open_uk_roles": 21,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/arcadis-llp",
+      "company_url": "https://jobsdato.com/companies/arcadis"
     },
     {
       "name": "Cancer Research UK",
@@ -704,6 +713,15 @@
       "company_url": "https://jobsdato.com/companies/cummins"
     },
     {
+      "name": "Finning (UK) Ltd",
+      "slug": "finning-uk-ltd",
+      "town": "Cannock",
+      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
+      "open_uk_roles": 19,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/finning-uk-ltd",
+      "company_url": "https://jobsdato.com/companies/finning"
+    },
+    {
       "name": "Mistral AI UK Limited",
       "slug": "mistral-ai-uk-limited",
       "town": "London",
@@ -758,13 +776,22 @@
       "company_url": "https://jobsdato.com/companies/breedon"
     },
     {
-      "name": "Finning (UK) Ltd",
-      "slug": "finning-uk-ltd",
-      "town": "Cannock",
-      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
+      "name": "CrowdStrike UK Limited",
+      "slug": "crowdstrike-uk-limited",
+      "town": "London",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
       "open_uk_roles": 18,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/finning-uk-ltd",
-      "company_url": "https://jobsdato.com/companies/finning"
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/crowdstrike-uk-limited",
+      "company_url": "https://jobsdato.com/companies/crowdstrike"
+    },
+    {
+      "name": "Forvis Mazars LLP",
+      "slug": "forvis-mazars-llp",
+      "town": "London",
+      "routes": "Global Business Mobility: Graduate Trainee; Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 18,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/forvis-mazars-llp",
+      "company_url": "https://jobsdato.com/companies/forvis-mazars"
     },
     {
       "name": "Graphcore Limited",
@@ -785,15 +812,6 @@
       "company_url": "https://jobsdato.com/companies/ikea"
     },
     {
-      "name": "CrowdStrike UK Limited",
-      "slug": "crowdstrike-uk-limited",
-      "town": "London",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 17,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/crowdstrike-uk-limited",
-      "company_url": "https://jobsdato.com/companies/crowdstrike"
-    },
-    {
       "name": "RED BULL RACING LTD",
       "slug": "red-bull-racing-ltd",
       "town": "Milton Keynes",
@@ -812,13 +830,13 @@
       "company_url": "https://jobsdato.com/companies/savills"
     },
     {
-      "name": "SharkNinja Europe Ltd",
-      "slug": "sharkninja-europe-ltd",
-      "town": "Leeds",
-      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
-      "open_uk_roles": 17,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/sharkninja-europe-ltd",
-      "company_url": "https://jobsdato.com/companies/sharkninja"
+      "name": "Autodesk Ltd",
+      "slug": "autodesk-ltd",
+      "town": "Birmingham",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 16,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/autodesk-ltd",
+      "company_url": "https://jobsdato.com/companies/autodesk"
     },
     {
       "name": "Chanel Limited",
@@ -828,15 +846,6 @@
       "open_uk_roles": 16,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/chanel-limited",
       "company_url": "https://jobsdato.com/companies/chanel"
-    },
-    {
-      "name": "Monzo Bank Ltd",
-      "slug": "monzo-bank-ltd",
-      "town": "London",
-      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
-      "open_uk_roles": 16,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/monzo-bank-ltd",
-      "company_url": "https://jobsdato.com/companies/monzo"
     },
     {
       "name": "NTT DATA UK LIMITED",
@@ -855,6 +864,15 @@
       "open_uk_roles": 16,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/renishaw-plc",
       "company_url": "https://jobsdato.com/companies/renishaw"
+    },
+    {
+      "name": "SharkNinja Europe Ltd",
+      "slug": "sharkninja-europe-ltd",
+      "town": "Leeds",
+      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
+      "open_uk_roles": 16,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/sharkninja-europe-ltd",
+      "company_url": "https://jobsdato.com/companies/sharkninja"
     },
     {
       "name": "Volvo Group UK Ltd",
@@ -911,6 +929,15 @@
       "company_url": "https://jobsdato.com/companies/northumbrian-water"
     },
     {
+      "name": "QinetiQ Group Plc",
+      "slug": "qinetiq-group-plc",
+      "town": "Farnborough",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker; Global Business Mobility: Graduate Trainee",
+      "open_uk_roles": 15,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/qinetiq-group-plc",
+      "company_url": "https://jobsdato.com/companies/qinetiq"
+    },
+    {
       "name": "SLR Consulting Limited",
       "slug": "slr-consulting-limited",
       "town": "London",
@@ -927,15 +954,6 @@
       "open_uk_roles": 15,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/terex-gb-limited",
       "company_url": "https://jobsdato.com/companies/terex"
-    },
-    {
-      "name": "Autodesk Ltd",
-      "slug": "autodesk-ltd",
-      "town": "Birmingham",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 14,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/autodesk-ltd",
-      "company_url": "https://jobsdato.com/companies/autodesk"
     },
     {
       "name": "Clyde & Co LLP",
@@ -965,24 +983,6 @@
       "company_url": "https://jobsdato.com/companies/global-relay"
     },
     {
-      "name": "Intertek Group plc",
-      "slug": "intertek-group-plc",
-      "town": "London",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 14,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/intertek-group-plc",
-      "company_url": "https://jobsdato.com/companies/intertek"
-    },
-    {
-      "name": "LEGO Company Ltd",
-      "slug": "lego-company-ltd",
-      "town": "Slough",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 14,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/lego-company-ltd",
-      "company_url": "https://jobsdato.com/companies/lego"
-    },
-    {
       "name": "Lockheed Martin UK Ltd",
       "slug": "lockheed-martin-uk-ltd",
       "town": "Whiteley",
@@ -990,15 +990,6 @@
       "open_uk_roles": 14,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/lockheed-martin-uk-ltd",
       "company_url": "https://jobsdato.com/companies/lockheed-martin"
-    },
-    {
-      "name": "QinetiQ Group Plc",
-      "slug": "qinetiq-group-plc",
-      "town": "Farnborough",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker; Global Business Mobility: Graduate Trainee",
-      "open_uk_roles": 14,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/qinetiq-group-plc",
-      "company_url": "https://jobsdato.com/companies/qinetiq"
     },
     {
       "name": "Swarovski UK Limited",
@@ -1019,6 +1010,15 @@
       "company_url": "https://jobsdato.com/companies/anaplan"
     },
     {
+      "name": "Baringa Partners LLP",
+      "slug": "baringa-partners-llp",
+      "town": "London",
+      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
+      "open_uk_roles": 13,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/baringa-partners-llp",
+      "company_url": "https://jobsdato.com/companies/baringa"
+    },
+    {
       "name": "Financial Conduct Authority",
       "slug": "financial-conduct-authority",
       "town": "London",
@@ -1035,6 +1035,24 @@
       "open_uk_roles": 13,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/huel-limited",
       "company_url": "https://jobsdato.com/companies/huel"
+    },
+    {
+      "name": "Intertek Group plc",
+      "slug": "intertek-group-plc",
+      "town": "London",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 13,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/intertek-group-plc",
+      "company_url": "https://jobsdato.com/companies/intertek"
+    },
+    {
+      "name": "LEGO Company Ltd",
+      "slug": "lego-company-ltd",
+      "town": "Slough",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 13,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/lego-company-ltd",
+      "company_url": "https://jobsdato.com/companies/lego"
     },
     {
       "name": "Mondelez UK Limited",
@@ -1062,15 +1080,6 @@
       "open_uk_roles": 13,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/salesforce-uk-limited",
       "company_url": "https://jobsdato.com/companies/salesforce"
-    },
-    {
-      "name": "The Body Shop International Limited",
-      "slug": "the-body-shop-international-limited",
-      "town": "Littlehampton",
-      "routes": "Skilled Worker",
-      "open_uk_roles": 13,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/the-body-shop-international-limited",
-      "company_url": "https://jobsdato.com/companies/the-body-shop"
     },
     {
       "name": "Belmond (UK) Limited",
@@ -1109,6 +1118,15 @@
       "company_url": "https://jobsdato.com/companies/dac-beachcroft"
     },
     {
+      "name": "Databricks UK Limited",
+      "slug": "databricks-uk-limited",
+      "town": "London",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 12,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/databricks-uk-limited",
+      "company_url": "https://jobsdato.com/companies/databricks"
+    },
+    {
       "name": "Essity UK Ltd",
       "slug": "essity-uk-ltd",
       "town": "Dunstable",
@@ -1116,15 +1134,6 @@
       "open_uk_roles": 12,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/essity-uk-ltd",
       "company_url": "https://jobsdato.com/companies/essity"
-    },
-    {
-      "name": "Intercom Software UK Limited",
-      "slug": "intercom-software-uk-limited",
-      "town": "London",
-      "routes": "Skilled Worker",
-      "open_uk_roles": 12,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/intercom-software-uk-limited",
-      "company_url": "https://jobsdato.com/companies/intercom"
     },
     {
       "name": "Richemont International Limited",
@@ -1172,6 +1181,15 @@
       "company_url": "https://jobsdato.com/companies/space-nk"
     },
     {
+      "name": "The Body Shop International Limited",
+      "slug": "the-body-shop-international-limited",
+      "town": "Littlehampton",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 12,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/the-body-shop-international-limited",
+      "company_url": "https://jobsdato.com/companies/the-body-shop"
+    },
+    {
       "name": "Affinity Water",
       "slug": "affinity-water",
       "town": "Hatfield",
@@ -1199,6 +1217,15 @@
       "company_url": "https://jobsdato.com/companies/alphasights"
     },
     {
+      "name": "Autotrader Limited",
+      "slug": "autotrader-limited",
+      "town": "Manchester",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 11,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/autotrader-limited",
+      "company_url": "https://jobsdato.com/companies/autotrader-group"
+    },
+    {
       "name": "CAPITAL ONE (EUROPE) PLC",
       "slug": "capital-one-europe-plc",
       "town": "Nottingham",
@@ -1206,6 +1233,15 @@
       "open_uk_roles": 11,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/capital-one-europe-plc",
       "company_url": "https://jobsdato.com/companies/capital-one"
+    },
+    {
+      "name": "Cotswold Archaeology",
+      "slug": "cotswold-archaeology",
+      "town": "Kemble",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 11,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/cotswold-archaeology",
+      "company_url": "https://jobsdato.com/companies/cotswold-archaeology"
     },
     {
       "name": "Coventry University",
@@ -1217,15 +1253,6 @@
       "company_url": "https://jobsdato.com/companies/coventry-university"
     },
     {
-      "name": "Databricks UK Limited",
-      "slug": "databricks-uk-limited",
-      "town": "London",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 11,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/databricks-uk-limited",
-      "company_url": "https://jobsdato.com/companies/databricks"
-    },
-    {
       "name": "Future PLC",
       "slug": "future-plc",
       "town": "London",
@@ -1233,6 +1260,15 @@
       "open_uk_roles": 11,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/future-plc",
       "company_url": "https://jobsdato.com/companies/future-plc"
+    },
+    {
+      "name": "GBT Travel Services UK Limited",
+      "slug": "gbt-travel-services-uk-limited",
+      "town": "London",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 11,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/gbt-travel-services-uk-limited",
+      "company_url": "https://jobsdato.com/companies/amex-gbt"
     },
     {
       "name": "Insurtech Insights Limited",
@@ -1244,6 +1280,15 @@
       "company_url": "https://jobsdato.com/companies/insurtech-insights"
     },
     {
+      "name": "Intercom Software UK Limited",
+      "slug": "intercom-software-uk-limited",
+      "town": "London",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 11,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/intercom-software-uk-limited",
+      "company_url": "https://jobsdato.com/companies/intercom"
+    },
+    {
       "name": "ITV plc",
       "slug": "itv-plc",
       "town": "London",
@@ -1251,6 +1296,15 @@
       "open_uk_roles": 11,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/itv-plc",
       "company_url": "https://jobsdato.com/companies/itv"
+    },
+    {
+      "name": "JFrog UK Limited",
+      "slug": "jfrog-uk-limited",
+      "town": "London",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 11,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/jfrog-uk-limited",
+      "company_url": "https://jobsdato.com/companies/jfrog"
     },
     {
       "name": "Oxford Nanopore Technologies plc.",
@@ -1298,6 +1352,15 @@
       "company_url": "https://jobsdato.com/companies/zoetis"
     },
     {
+      "name": "Accenture (UK) Limited",
+      "slug": "accenture-uk-limited",
+      "town": "London",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 10,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/accenture-uk-limited",
+      "company_url": "https://jobsdato.com/companies/accenture"
+    },
+    {
       "name": "Aggreko UK Limited",
       "slug": "aggreko-uk-limited",
       "town": "Cannock",
@@ -1334,15 +1397,6 @@
       "company_url": "https://jobsdato.com/companies/costar"
     },
     {
-      "name": "GBT Travel Services UK Limited",
-      "slug": "gbt-travel-services-uk-limited",
-      "town": "London",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 10,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/gbt-travel-services-uk-limited",
-      "company_url": "https://jobsdato.com/companies/amex-gbt"
-    },
-    {
       "name": "Greystar Europe Holdings Ltd",
       "slug": "greystar-europe-holdings-ltd",
       "town": "London",
@@ -1370,15 +1424,6 @@
       "company_url": "https://jobsdato.com/companies/marshalls"
     },
     {
-      "name": "Multiverse Group Limited",
-      "slug": "multiverse-group-limited",
-      "town": "London",
-      "routes": "Skilled Worker",
-      "open_uk_roles": 10,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/multiverse-group-limited",
-      "company_url": "https://jobsdato.com/companies/multiverse"
-    },
-    {
       "name": "Puig UK Limited",
       "slug": "puig-uk-limited",
       "town": "London",
@@ -1397,13 +1442,13 @@
       "company_url": "https://jobsdato.com/companies/triodos-bank"
     },
     {
-      "name": "Accenture (UK) Limited",
-      "slug": "accenture-uk-limited",
-      "town": "London",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "name": "Anduril Industries UK Limited",
+      "slug": "anduril-industries-uk-limited",
+      "town": "Cheltenham",
+      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
       "open_uk_roles": 9,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/accenture-uk-limited",
-      "company_url": "https://jobsdato.com/companies/accenture"
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/anduril-industries-uk-limited",
+      "company_url": "https://jobsdato.com/companies/anduril-industries"
     },
     {
       "name": "Avanade UK Limited",
@@ -1451,6 +1496,24 @@
       "company_url": "https://jobsdato.com/companies/kp-snacks"
     },
     {
+      "name": "Multiverse Group Limited",
+      "slug": "multiverse-group-limited",
+      "town": "London",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 9,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/multiverse-group-limited",
+      "company_url": "https://jobsdato.com/companies/multiverse"
+    },
+    {
+      "name": "NTT Global Data Centers EMEA UK Ltd",
+      "slug": "ntt-global-data-centers-emea-uk-ltd",
+      "town": "Hemel Hempstead",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 9,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/ntt-global-data-centers-emea-uk-ltd",
+      "company_url": "https://jobsdato.com/companies/ntt-global-data-centers"
+    },
+    {
       "name": "PsiQuantum Ltd",
       "slug": "psiquantum-ltd",
       "town": "Burnham",
@@ -1476,6 +1539,15 @@
       "open_uk_roles": 9,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/st-james-s-place-plc",
       "company_url": "https://jobsdato.com/companies/st-james-s-place"
+    },
+    {
+      "name": "Symphony Communication Services UK Limited",
+      "slug": "symphony-communication-services-uk-limited",
+      "town": "London",
+      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
+      "open_uk_roles": 9,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/symphony-communication-services-uk-limited",
+      "company_url": "https://jobsdato.com/companies/symphony-communication-services"
     },
     {
       "name": "TD SYNNEX UK LIMITED",
@@ -1505,15 +1577,6 @@
       "company_url": "https://jobsdato.com/companies/associated-british-ports-abp"
     },
     {
-      "name": "Autotrader Limited",
-      "slug": "autotrader-limited",
-      "town": "Manchester",
-      "routes": "Skilled Worker",
-      "open_uk_roles": 8,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/autotrader-limited",
-      "company_url": "https://jobsdato.com/companies/autotrader-group"
-    },
-    {
       "name": "AVEVA Solutions Ltd",
       "slug": "aveva-solutions-ltd",
       "town": "Cambridge",
@@ -1532,15 +1595,6 @@
       "company_url": "https://jobsdato.com/companies/axelera-ai"
     },
     {
-      "name": "Boston Scientific Limited",
-      "slug": "boston-scientific-limited",
-      "town": "Hemel Hempstead",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 8,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/boston-scientific-limited",
-      "company_url": "https://jobsdato.com/companies/boston-scientific"
-    },
-    {
       "name": "Ecolab Limited",
       "slug": "ecolab-limited",
       "town": "Northwich",
@@ -1557,6 +1611,15 @@
       "open_uk_roles": 8,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/equinix-services-limited",
       "company_url": "https://jobsdato.com/companies/equinix"
+    },
+    {
+      "name": "Genpact (UK) Ltd",
+      "slug": "genpact-uk-ltd",
+      "town": "London",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 8,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/genpact-uk-ltd",
+      "company_url": "https://jobsdato.com/companies/genpact"
     },
     {
       "name": "HALEON UK SERVICES LIMITED",
@@ -1640,6 +1703,15 @@
       "company_url": "https://jobsdato.com/companies/parexel"
     },
     {
+      "name": "Rightmove Group Ltd",
+      "slug": "rightmove-group-ltd",
+      "town": "Milton Keynes",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 8,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/rightmove-group-ltd",
+      "company_url": "https://jobsdato.com/companies/rightmove"
+    },
+    {
       "name": "Sandvik Holdings Limited",
       "slug": "sandvik-holdings-limited",
       "town": "Halesowen",
@@ -1685,31 +1757,22 @@
       "company_url": "https://jobsdato.com/companies/victrex"
     },
     {
-      "name": "Zapp Group Limited",
-      "slug": "zapp-group-limited",
+      "name": "Acturis Ltd",
+      "slug": "acturis-ltd",
       "town": "London",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 8,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/zapp-group-limited",
-      "company_url": "https://jobsdato.com/companies/zapp"
-    },
-    {
-      "name": "Zscaler UK Ltd",
-      "slug": "zscaler-uk-ltd",
-      "town": "London",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 8,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/zscaler-uk-ltd",
-      "company_url": "https://jobsdato.com/companies/zscaler"
-    },
-    {
-      "name": "Airwallex (UK) Limited",
-      "slug": "airwallex-uk-limited",
-      "town": "London",
-      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
+      "routes": "Skilled Worker",
       "open_uk_roles": 7,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/airwallex-uk-limited",
-      "company_url": "https://jobsdato.com/companies/airwallex"
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/acturis-ltd",
+      "company_url": "https://jobsdato.com/companies/acturis"
+    },
+    {
+      "name": "AlixPartners UK LLP",
+      "slug": "alixpartners-uk-llp",
+      "town": "London",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 7,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/alixpartners-uk-llp",
+      "company_url": "https://jobsdato.com/companies/alixpartners"
     },
     {
       "name": "Aristocrat Technologies Europe Ltd.",
@@ -1730,6 +1793,24 @@
       "company_url": "https://jobsdato.com/companies/aviva"
     },
     {
+      "name": "Binance Europe Limited",
+      "slug": "binance-europe-limited",
+      "town": "London",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 7,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/binance-europe-limited",
+      "company_url": "https://jobsdato.com/companies/binance"
+    },
+    {
+      "name": "Boston Scientific Limited",
+      "slug": "boston-scientific-limited",
+      "town": "Hemel Hempstead",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 7,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/boston-scientific-limited",
+      "company_url": "https://jobsdato.com/companies/boston-scientific"
+    },
+    {
       "name": "Braze Limited",
       "slug": "braze-limited",
       "town": "London",
@@ -1748,6 +1829,15 @@
       "company_url": "https://jobsdato.com/companies/clearwater-analytics"
     },
     {
+      "name": "Dyson",
+      "slug": "dyson",
+      "town": "Malmesbury",
+      "routes": "Skilled Worker; Global Business Mobility: Graduate Trainee; Global Business Mobility: Senior or Specialist Worker",
+      "open_uk_roles": 7,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/dyson",
+      "company_url": "https://jobsdato.com/companies/dyson"
+    },
+    {
       "name": "Fox's Burton's Companies (FBC) UK Limited",
       "slug": "fox-s-burton-s-companies-fbc-uk-limited",
       "town": "London",
@@ -1757,15 +1847,6 @@
       "company_url": "https://jobsdato.com/companies/fox-s-burton-s-companies-fbc"
     },
     {
-      "name": "Genpact (UK) Ltd",
-      "slug": "genpact-uk-ltd",
-      "town": "London",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 7,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/genpact-uk-ltd",
-      "company_url": "https://jobsdato.com/companies/genpact"
-    },
-    {
       "name": "Halma Plc",
       "slug": "halma-plc",
       "town": "Amersham",
@@ -1773,6 +1854,15 @@
       "open_uk_roles": 7,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/halma-plc",
       "company_url": "https://jobsdato.com/companies/halma"
+    },
+    {
+      "name": "Inizio Evoke Europe Limited",
+      "slug": "inizio-evoke-europe-limited",
+      "town": "London",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 7,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/inizio-evoke-europe-limited",
+      "company_url": "https://jobsdato.com/companies/inizio-evoke"
     },
     {
       "name": "Invesco UK Limited",
@@ -1793,15 +1883,6 @@
       "company_url": "https://jobsdato.com/companies/isio"
     },
     {
-      "name": "iwoca Limited",
-      "slug": "iwoca-limited",
-      "town": "London",
-      "routes": "Skilled Worker",
-      "open_uk_roles": 7,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/iwoca-limited",
-      "company_url": "https://jobsdato.com/companies/iwoca"
-    },
-    {
       "name": "OpenAI UK Ltd",
       "slug": "openai-uk-ltd",
       "town": "London",
@@ -1818,6 +1899,15 @@
       "open_uk_roles": 7,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/peel-ports-investments-limited",
       "company_url": "https://jobsdato.com/companies/peel-ports-investments"
+    },
+    {
+      "name": "QVC UK",
+      "slug": "qvc-uk",
+      "town": "London",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 7,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/qvc-uk",
+      "company_url": "https://jobsdato.com/companies/qvc"
     },
     {
       "name": "Reddit UK Ltd",
@@ -1883,13 +1973,31 @@
       "company_url": "https://jobsdato.com/companies/white-stuff"
     },
     {
-      "name": "Zopa Bank Limited",
-      "slug": "zopa-bank-limited",
+      "name": "Zapp Group Limited",
+      "slug": "zapp-group-limited",
       "town": "London",
-      "routes": "Skilled Worker",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
       "open_uk_roles": 7,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/zopa-bank-limited",
-      "company_url": "https://jobsdato.com/companies/zopa"
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/zapp-group-limited",
+      "company_url": "https://jobsdato.com/companies/zapp"
+    },
+    {
+      "name": "Zscaler UK Ltd",
+      "slug": "zscaler-uk-ltd",
+      "town": "London",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 7,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/zscaler-uk-ltd",
+      "company_url": "https://jobsdato.com/companies/zscaler"
+    },
+    {
+      "name": "Airwallex (UK) Limited",
+      "slug": "airwallex-uk-limited",
+      "town": "London",
+      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
+      "open_uk_roles": 6,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/airwallex-uk-limited",
+      "company_url": "https://jobsdato.com/companies/airwallex"
     },
     {
       "name": "AKQA Ltd",
@@ -1908,15 +2016,6 @@
       "open_uk_roles": 6,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/amgen-limited",
       "company_url": "https://jobsdato.com/companies/amgen"
-    },
-    {
-      "name": "Anduril Industries UK Limited",
-      "slug": "anduril-industries-uk-limited",
-      "town": "Cheltenham",
-      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
-      "open_uk_roles": 6,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/anduril-industries-uk-limited",
-      "company_url": "https://jobsdato.com/companies/anduril-industries"
     },
     {
       "name": "AspenTech Ltd",
@@ -1953,15 +2052,6 @@
       "open_uk_roles": 6,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/city-football-group-limited",
       "company_url": "https://jobsdato.com/companies/city-football-group"
-    },
-    {
-      "name": "Cohere UK Ltd",
-      "slug": "cohere-uk-ltd",
-      "town": "London",
-      "routes": "Skilled Worker",
-      "open_uk_roles": 6,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/cohere-uk-ltd",
-      "company_url": "https://jobsdato.com/companies/cohere"
     },
     {
       "name": "DNA Payments Limited",
@@ -2063,13 +2153,13 @@
       "company_url": "https://jobsdato.com/companies/infinitesima"
     },
     {
-      "name": "Jellyfish Group Ltd",
-      "slug": "jellyfish-group-ltd",
-      "town": "Reigate",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "name": "iwoca Limited",
+      "slug": "iwoca-limited",
+      "town": "London",
+      "routes": "Skilled Worker",
       "open_uk_roles": 6,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/jellyfish-group-ltd",
-      "company_url": "https://jobsdato.com/companies/jellyfish-908c2b"
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/iwoca-limited",
+      "company_url": "https://jobsdato.com/companies/iwoca"
     },
     {
       "name": "London Business School",
@@ -2117,15 +2207,6 @@
       "company_url": "https://jobsdato.com/companies/mri-software"
     },
     {
-      "name": "QVC UK",
-      "slug": "qvc-uk",
-      "town": "London",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 6,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/qvc-uk",
-      "company_url": "https://jobsdato.com/companies/qvc"
-    },
-    {
       "name": "Recorded Future UK Limited",
       "slug": "recorded-future-uk-limited",
       "town": "London",
@@ -2133,15 +2214,6 @@
       "open_uk_roles": 6,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/recorded-future-uk-limited",
       "company_url": "https://jobsdato.com/companies/recorded-future"
-    },
-    {
-      "name": "Riverlane Ltd",
-      "slug": "riverlane-ltd",
-      "town": "Cambridge",
-      "routes": "Skilled Worker",
-      "open_uk_roles": 6,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/riverlane-ltd",
-      "company_url": "https://jobsdato.com/companies/riverlane"
     },
     {
       "name": "Scottish Water",
@@ -2171,15 +2243,6 @@
       "company_url": "https://jobsdato.com/companies/financial-times"
     },
     {
-      "name": "Twilio UK Limited",
-      "slug": "twilio-uk-limited",
-      "town": "London",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 6,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/twilio-uk-limited",
-      "company_url": "https://jobsdato.com/companies/twilio"
-    },
-    {
       "name": "Ultralytics Ltd",
       "slug": "ultralytics-ltd",
       "town": "London",
@@ -2207,13 +2270,13 @@
       "company_url": "https://jobsdato.com/companies/xceptor"
     },
     {
-      "name": "Adecco UK Limited",
-      "slug": "adecco-uk-limited",
+      "name": "Zopa Bank Limited",
+      "slug": "zopa-bank-limited",
       "town": "London",
-      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
-      "open_uk_roles": 5,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/adecco-uk-limited",
-      "company_url": "https://jobsdato.com/companies/adecco"
+      "routes": "Skilled Worker",
+      "open_uk_roles": 6,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/zopa-bank-limited",
+      "company_url": "https://jobsdato.com/companies/zopa"
     },
     {
       "name": "Alexander Dennis Limited",
@@ -2259,6 +2322,15 @@
       "open_uk_roles": 5,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/bauer-media-outdoor-international-limited",
       "company_url": "https://jobsdato.com/companies/bauer-media-outdoor"
+    },
+    {
+      "name": "Cohere UK Ltd",
+      "slug": "cohere-uk-ltd",
+      "town": "London",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 5,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/cohere-uk-ltd",
+      "company_url": "https://jobsdato.com/companies/cohere"
     },
     {
       "name": "Croda International Plc",
@@ -2333,15 +2405,6 @@
       "company_url": "https://jobsdato.com/companies/general-mills"
     },
     {
-      "name": "Genius Sports UK Ltd",
-      "slug": "genius-sports-uk-ltd",
-      "town": "London",
-      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
-      "open_uk_roles": 5,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/genius-sports-uk-ltd",
-      "company_url": "https://jobsdato.com/companies/genius-sports"
-    },
-    {
       "name": "Gentoo Group Ltd",
       "slug": "gentoo-group-ltd",
       "town": "Sunderland",
@@ -2358,6 +2421,15 @@
       "open_uk_roles": 5,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/hexaware-technologies-uk-ltd",
       "company_url": "https://jobsdato.com/companies/hexaware-technologies"
+    },
+    {
+      "name": "HOTEL CO 51 UK LIMITED",
+      "slug": "hotel-co-51-uk-limited",
+      "town": "Hounslow",
+      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
+      "open_uk_roles": 5,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/hotel-co-51-uk-limited",
+      "company_url": "https://jobsdato.com/companies/hotel-co-51-uk"
     },
     {
       "name": "HP Inc UK Limited",
@@ -2385,6 +2457,15 @@
       "open_uk_roles": 5,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/insulet-international-limited",
       "company_url": "https://jobsdato.com/companies/insulet"
+    },
+    {
+      "name": "Jellyfish Group Ltd",
+      "slug": "jellyfish-group-ltd",
+      "town": "Reigate",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 5,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/jellyfish-group-ltd",
+      "company_url": "https://jobsdato.com/companies/jellyfish-908c2b"
     },
     {
       "name": "Linklaters",
@@ -2423,24 +2504,6 @@
       "company_url": "https://jobsdato.com/companies/nexperia"
     },
     {
-      "name": "NTT Global Data Centers EMEA UK Ltd",
-      "slug": "ntt-global-data-centers-emea-uk-ltd",
-      "town": "Hemel Hempstead",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 5,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/ntt-global-data-centers-emea-uk-ltd",
-      "company_url": "https://jobsdato.com/companies/ntt-global-data-centers"
-    },
-    {
-      "name": "NVIDIA Ltd",
-      "slug": "nvidia-ltd",
-      "town": "Reading",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 5,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/nvidia-ltd",
-      "company_url": "https://jobsdato.com/companies/nvidia"
-    },
-    {
       "name": "Pernod Ricard UK Ltd",
       "slug": "pernod-ricard-uk-ltd",
       "town": "London",
@@ -2475,6 +2538,15 @@
       "open_uk_roles": 5,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/plum-fintech",
       "company_url": "https://jobsdato.com/companies/plum-fintech"
+    },
+    {
+      "name": "Riverlane Ltd",
+      "slug": "riverlane-ltd",
+      "town": "Cambridge",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 5,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/riverlane-ltd",
+      "company_url": "https://jobsdato.com/companies/riverlane"
     },
     {
       "name": "Springer Nature Limited",
@@ -2513,6 +2585,24 @@
       "company_url": "https://jobsdato.com/companies/toronto-dominion-bank"
     },
     {
+      "name": "Trinity Life Sciences UK Limited",
+      "slug": "trinity-life-sciences-uk-limited",
+      "town": "London",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 5,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/trinity-life-sciences-uk-limited",
+      "company_url": "https://jobsdato.com/companies/trinity-life-sciences"
+    },
+    {
+      "name": "Twilio UK Limited",
+      "slug": "twilio-uk-limited",
+      "town": "London",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 5,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/twilio-uk-limited",
+      "company_url": "https://jobsdato.com/companies/twilio"
+    },
+    {
       "name": "Unum Limited",
       "slug": "unum-limited",
       "town": "Dorking",
@@ -2547,6 +2637,15 @@
       "open_uk_roles": 4,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/acrisure-international-holdings",
       "company_url": "https://jobsdato.com/companies/acrisure"
+    },
+    {
+      "name": "Adecco UK Limited",
+      "slug": "adecco-uk-limited",
+      "town": "London",
+      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
+      "open_uk_roles": 4,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/adecco-uk-limited",
+      "company_url": "https://jobsdato.com/companies/adecco"
     },
     {
       "name": "Airbnb UK Limited",
@@ -2646,24 +2745,6 @@
       "open_uk_roles": 4,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/coloplast-limited",
       "company_url": "https://jobsdato.com/companies/coloplast"
-    },
-    {
-      "name": "Darktrace Holdings Limited",
-      "slug": "darktrace-holdings-limited",
-      "town": "Cambridge",
-      "routes": "Skilled Worker",
-      "open_uk_roles": 4,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/darktrace-holdings-limited",
-      "company_url": "https://jobsdato.com/companies/darktrace"
-    },
-    {
-      "name": "Dyson",
-      "slug": "dyson",
-      "town": "Malmesbury",
-      "routes": "Skilled Worker; Global Business Mobility: Graduate Trainee; Global Business Mobility: Senior or Specialist Worker",
-      "open_uk_roles": 4,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/dyson",
-      "company_url": "https://jobsdato.com/companies/dyson"
     },
     {
       "name": "Eli Lilly and Company Limited",
@@ -2774,22 +2855,13 @@
       "company_url": "https://jobsdato.com/companies/general-atlantic"
     },
     {
-      "name": "Granola Labs",
-      "slug": "granola-labs",
+      "name": "Genius Sports UK Ltd",
+      "slug": "genius-sports-uk-ltd",
       "town": "London",
-      "routes": "Skilled Worker",
+      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
       "open_uk_roles": 4,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/granola-labs",
-      "company_url": "https://jobsdato.com/companies/granola"
-    },
-    {
-      "name": "HANGAR 13 UK LIMITED",
-      "slug": "hangar-13-uk-limited",
-      "town": "Brighton",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 4,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/hangar-13-uk-limited",
-      "company_url": "https://jobsdato.com/companies/hangar-13"
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/genius-sports-uk-ltd",
+      "company_url": "https://jobsdato.com/companies/genius-sports"
     },
     {
       "name": "Heidrick & Struggles (UK) Ltd",
@@ -2828,6 +2900,15 @@
       "company_url": "https://jobsdato.com/companies/isomorphic-labs"
     },
     {
+      "name": "Jack Morton Worldwide Limited",
+      "slug": "jack-morton-worldwide-limited",
+      "town": "London",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 4,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/jack-morton-worldwide-limited",
+      "company_url": "https://jobsdato.com/companies/jack-morton-worldwide"
+    },
+    {
       "name": "Keywords Studios Limited",
       "slug": "keywords-studios-limited",
       "town": "London",
@@ -2835,6 +2916,15 @@
       "open_uk_roles": 4,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/keywords-studios-limited",
       "company_url": "https://jobsdato.com/companies/keywords-studios"
+    },
+    {
+      "name": "Kubus Group Limited",
+      "slug": "kubus-group-limited",
+      "town": "Kemble",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 4,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/kubus-group-limited",
+      "company_url": "https://jobsdato.com/companies/kubus-group-limited"
     },
     {
       "name": "LeoVegas UK Limited",
@@ -3026,15 +3116,6 @@
       "company_url": "https://jobsdato.com/companies/scopely"
     },
     {
-      "name": "SumUp Payments Limited",
-      "slug": "sumup-payments-limited",
-      "town": "London",
-      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
-      "open_uk_roles": 4,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/sumup-payments-limited",
-      "company_url": "https://jobsdato.com/companies/sumup"
-    },
-    {
       "name": "Swiss Re Services Ltd",
       "slug": "swiss-re-services-ltd",
       "town": "London",
@@ -3060,6 +3141,24 @@
       "open_uk_roles": 4,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/synthesia-limited",
       "company_url": "https://jobsdato.com/companies/synthesia"
+    },
+    {
+      "name": "Too Good To Go Ltd",
+      "slug": "too-good-to-go-ltd",
+      "town": "London",
+      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
+      "open_uk_roles": 4,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/too-good-to-go-ltd",
+      "company_url": "https://jobsdato.com/companies/too-good-to-go"
+    },
+    {
+      "name": "Unilever UK Limited",
+      "slug": "unilever-uk-limited",
+      "town": "Kingston-upon-Thames",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Global Business Mobility: Graduate Trainee; Skilled Worker",
+      "open_uk_roles": 4,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/unilever-uk-limited",
+      "company_url": "https://jobsdato.com/companies/unilever"
     },
     {
       "name": "Unisys Limited",
@@ -3125,15 +3224,6 @@
       "company_url": "https://jobsdato.com/companies/workday"
     },
     {
-      "name": "XYZ Reality Ltd",
-      "slug": "xyz-reality-ltd",
-      "town": "London",
-      "routes": "Skilled Worker",
-      "open_uk_roles": 4,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/xyz-reality-ltd",
-      "company_url": "https://jobsdato.com/companies/xyz-reality"
-    },
-    {
       "name": "9fin Limited",
       "slug": "9fin-limited",
       "town": "London",
@@ -3152,15 +3242,6 @@
       "company_url": "https://jobsdato.com/companies/alfa-laval"
     },
     {
-      "name": "Anthropic Limited",
-      "slug": "anthropic-limited",
-      "town": "London",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 3,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/anthropic-limited",
-      "company_url": "https://jobsdato.com/companies/anthropic"
-    },
-    {
       "name": "ARJO UK LTD",
       "slug": "arjo-uk-ltd",
       "town": "Houghton Regis",
@@ -3168,6 +3249,15 @@
       "open_uk_roles": 3,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/arjo-uk-ltd",
       "company_url": "https://jobsdato.com/companies/arjo"
+    },
+    {
+      "name": "Aston Villa Football Club Limited",
+      "slug": "aston-villa-football-club-limited",
+      "town": "Birmingham",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 3,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/aston-villa-football-club-limited",
+      "company_url": "https://jobsdato.com/companies/aston-villa-football-club"
     },
     {
       "name": "Astrid & Miyu Ltd",
@@ -3332,15 +3422,6 @@
       "company_url": "https://jobsdato.com/companies/clarksons"
     },
     {
-      "name": "CO INTERNATIONAL LTD",
-      "slug": "co-international-ltd",
-      "town": "Manchester",
-      "routes": "Skilled Worker",
-      "open_uk_roles": 3,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/co-international-ltd",
-      "company_url": "https://jobsdato.com/companies/international"
-    },
-    {
       "name": "Cohesity International UK Limited",
       "slug": "cohesity-international-uk-limited",
       "town": "London",
@@ -3357,6 +3438,15 @@
       "open_uk_roles": 3,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/constantine-limited",
       "company_url": "https://jobsdato.com/companies/constantine"
+    },
+    {
+      "name": "Darktrace Holdings Limited",
+      "slug": "darktrace-holdings-limited",
+      "town": "Cambridge",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 3,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/darktrace-holdings-limited",
+      "company_url": "https://jobsdato.com/companies/darktrace"
     },
     {
       "name": "Datasite UK Ltd.",
@@ -3530,6 +3620,24 @@
       "company_url": "https://jobsdato.com/companies/intapp"
     },
     {
+      "name": "KnowledgeBrief Ltd.",
+      "slug": "knowledgebrief-ltd",
+      "town": "London",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 3,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/knowledgebrief-ltd",
+      "company_url": "https://jobsdato.com/companies/knowledgebrief"
+    },
+    {
+      "name": "LucaNet (UK) Limited",
+      "slug": "lucanet-uk-limited",
+      "town": "London",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 3,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/lucanet-uk-limited",
+      "company_url": "https://jobsdato.com/companies/lucanet-group"
+    },
+    {
       "name": "Made Tech Ltd",
       "slug": "made-tech-ltd",
       "town": "London",
@@ -3566,6 +3674,15 @@
       "company_url": "https://jobsdato.com/companies/molson-coors-brewing"
     },
     {
+      "name": "Motion Applied Limited",
+      "slug": "motion-applied-limited",
+      "town": "Woking",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 3,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/motion-applied-limited",
+      "company_url": "https://jobsdato.com/companies/motion-applied"
+    },
+    {
       "name": "Nadara Limited",
       "slug": "nadara-limited",
       "town": "Edinburgh",
@@ -3591,6 +3708,15 @@
       "open_uk_roles": 3,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/novo-nordisk-ltd",
       "company_url": "https://jobsdato.com/companies/novo-nordisk"
+    },
+    {
+      "name": "NVIDIA Ltd",
+      "slug": "nvidia-ltd",
+      "town": "Reading",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 3,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/nvidia-ltd",
+      "company_url": "https://jobsdato.com/companies/nvidia"
     },
     {
       "name": "Optiver UK Limited",
@@ -3672,6 +3798,15 @@
       "open_uk_roles": 3,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/quantexa-ltd",
       "company_url": "https://jobsdato.com/companies/quantexa"
+    },
+    {
+      "name": "Quantium Limited",
+      "slug": "quantium-limited",
+      "town": "London",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 3,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/quantium-limited",
+      "company_url": "https://jobsdato.com/companies/quantium"
     },
     {
       "name": "Rackspace Limited",
@@ -3836,15 +3971,6 @@
       "company_url": "https://jobsdato.com/companies/titan-wealth-holdings-limited"
     },
     {
-      "name": "Too Good To Go Ltd",
-      "slug": "too-good-to-go-ltd",
-      "town": "London",
-      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
-      "open_uk_roles": 3,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/too-good-to-go-ltd",
-      "company_url": "https://jobsdato.com/companies/too-good-to-go"
-    },
-    {
       "name": "Trafigura",
       "slug": "trafigura",
       "town": "London",
@@ -3870,6 +3996,15 @@
       "open_uk_roles": 3,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/trend-micro-uk-limited",
       "company_url": "https://jobsdato.com/companies/trend-micro"
+    },
+    {
+      "name": "TripAdvisor Ltd",
+      "slug": "tripadvisor-ltd",
+      "town": "London",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 3,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/tripadvisor-ltd",
+      "company_url": "https://jobsdato.com/companies/tripadvisor"
     },
     {
       "name": "TRM Labs UK Ltd",
@@ -3908,15 +4043,6 @@
       "company_url": "https://jobsdato.com/companies/uipath"
     },
     {
-      "name": "Unilever UK Limited",
-      "slug": "unilever-uk-limited",
-      "town": "Kingston-upon-Thames",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Global Business Mobility: Graduate Trainee; Skilled Worker",
-      "open_uk_roles": 3,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/unilever-uk-limited",
-      "company_url": "https://jobsdato.com/companies/unilever"
-    },
-    {
       "name": "Van Mossel Automotive Group UK Limited",
       "slug": "van-mossel-automotive-group-uk-limited",
       "town": "Poole",
@@ -3924,15 +4050,6 @@
       "open_uk_roles": 3,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/van-mossel-automotive-group-uk-limited",
       "company_url": "https://jobsdato.com/companies/van-mossel-automotive-group-uk-ltd"
-    },
-    {
-      "name": "Veeva Systems UK Ltd",
-      "slug": "veeva-systems-uk-ltd",
-      "town": "London",
-      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
-      "open_uk_roles": 3,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/veeva-systems-uk-ltd",
-      "company_url": "https://jobsdato.com/companies/veeva"
     },
     {
       "name": "Vertice Technology Ltd",
@@ -3980,6 +4097,24 @@
       "company_url": "https://jobsdato.com/companies/world-fuel-services"
     },
     {
+      "name": "XYZ Reality Ltd",
+      "slug": "xyz-reality-ltd",
+      "town": "London",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 3,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/xyz-reality-ltd",
+      "company_url": "https://jobsdato.com/companies/xyz-reality"
+    },
+    {
+      "name": "YouGov Plc",
+      "slug": "yougov-plc",
+      "town": "London",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 3,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/yougov-plc",
+      "company_url": "https://jobsdato.com/companies/yougov"
+    },
+    {
       "name": "Zinc Work Limited",
       "slug": "zinc-work-limited",
       "town": "London",
@@ -4007,13 +4142,13 @@
       "company_url": "https://jobsdato.com/companies/a24-group"
     },
     {
-      "name": "Acturis Ltd",
-      "slug": "acturis-ltd",
+      "name": "Adaptive Financial Consulting Ltd",
+      "slug": "adaptive-financial-consulting-ltd",
       "town": "London",
-      "routes": "Skilled Worker",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
       "open_uk_roles": 2,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/acturis-ltd",
-      "company_url": "https://jobsdato.com/companies/acturis"
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/adaptive-financial-consulting-ltd",
+      "company_url": "https://jobsdato.com/companies/adaptive-financial-consulting"
     },
     {
       "name": "ADDEPAR UK LTD",
@@ -4077,15 +4212,6 @@
       "open_uk_roles": 2,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/backbase-uk-limited",
       "company_url": "https://jobsdato.com/companies/backbase"
-    },
-    {
-      "name": "Basecamp Research",
-      "slug": "basecamp-research",
-      "town": "London",
-      "routes": "Skilled Worker",
-      "open_uk_roles": 2,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/basecamp-research",
-      "company_url": "https://jobsdato.com/companies/basecamp-research"
     },
     {
       "name": "Billigence Europe Limited",
@@ -4178,6 +4304,15 @@
       "company_url": "https://jobsdato.com/companies/chainguard"
     },
     {
+      "name": "Chatham Financial Europe Ltd",
+      "slug": "chatham-financial-europe-ltd",
+      "town": "London",
+      "routes": "Global Business Mobility: Graduate Trainee; Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 2,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/chatham-financial-europe-ltd",
+      "company_url": "https://jobsdato.com/companies/chatham-financial"
+    },
+    {
       "name": "Claimsorted Ltd",
       "slug": "claimsorted-ltd",
       "town": "London",
@@ -4232,6 +4367,15 @@
       "company_url": "https://jobsdato.com/companies/cloudinary"
     },
     {
+      "name": "CO INTERNATIONAL LTD",
+      "slug": "co-international-ltd",
+      "town": "Manchester",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 2,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/co-international-ltd",
+      "company_url": "https://jobsdato.com/companies/international"
+    },
+    {
       "name": "Commercial Ltd",
       "slug": "commercial-ltd",
       "town": "Cheltenham",
@@ -4239,15 +4383,6 @@
       "open_uk_roles": 2,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/commercial-ltd",
       "company_url": "https://jobsdato.com/companies/commercial"
-    },
-    {
-      "name": "Cosworth Limited",
-      "slug": "cosworth-limited",
-      "town": "Northampton",
-      "routes": "Skilled Worker",
-      "open_uk_roles": 2,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/cosworth-limited",
-      "company_url": "https://jobsdato.com/companies/cosworth"
     },
     {
       "name": "Danfoss Limited",
@@ -4320,15 +4455,6 @@
       "open_uk_roles": 2,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/epta-uk-limited",
       "company_url": "https://jobsdato.com/companies/epta"
-    },
-    {
-      "name": "EVERYMATRIX TECHNOLOGY (UK) LIMITED",
-      "slug": "everymatrix-technology-uk-limited",
-      "town": "London",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 2,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/everymatrix-technology-uk-limited",
-      "company_url": "https://jobsdato.com/companies/everymatrix"
     },
     {
       "name": "Formlabs Inc (UK) Limited",
@@ -4412,13 +4538,13 @@
       "company_url": "https://jobsdato.com/companies/getty-images"
     },
     {
-      "name": "GoCardless Limited",
-      "slug": "gocardless-limited",
+      "name": "Granola Labs",
+      "slug": "granola-labs",
       "town": "London",
-      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
+      "routes": "Skilled Worker",
       "open_uk_roles": 2,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/gocardless-limited",
-      "company_url": "https://jobsdato.com/companies/gocardless"
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/granola-labs",
+      "company_url": "https://jobsdato.com/companies/granola"
     },
     {
       "name": "Greenberg Traurig, LLP",
@@ -4455,6 +4581,15 @@
       "open_uk_roles": 2,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/humaans-software-uk-limited",
       "company_url": "https://jobsdato.com/companies/humaans"
+    },
+    {
+      "name": "Human Appeal",
+      "slug": "human-appeal",
+      "town": "Cheadle",
+      "routes": "Skilled Worker; Charity Worker",
+      "open_uk_roles": 2,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/human-appeal",
+      "company_url": "https://jobsdato.com/companies/human-appeal"
     },
     {
       "name": "Huron Consulting Services UK Ltd",
@@ -4610,15 +4745,6 @@
       "company_url": "https://jobsdato.com/companies/lotus-cars"
     },
     {
-      "name": "LucaNet (UK) Limited",
-      "slug": "lucanet-uk-limited",
-      "town": "London",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 2,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/lucanet-uk-limited",
-      "company_url": "https://jobsdato.com/companies/lucanet-group"
-    },
-    {
       "name": "MariaDB UK Limited",
       "slug": "mariadb-uk-limited",
       "town": "London",
@@ -4635,6 +4761,15 @@
       "open_uk_roles": 2,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/massive-rocket-limited",
       "company_url": "https://jobsdato.com/companies/massive-rocket"
+    },
+    {
+      "name": "Materiom CIC",
+      "slug": "materiom-cic",
+      "town": "London",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 2,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/materiom-cic",
+      "company_url": "https://jobsdato.com/companies/materiom"
     },
     {
       "name": "Matillion Limited",
@@ -4707,15 +4842,6 @@
       "open_uk_roles": 2,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/noble-foods-limited",
       "company_url": "https://jobsdato.com/companies/noble-foods"
-    },
-    {
-      "name": "Okta UK Ltd",
-      "slug": "okta-uk-ltd",
-      "town": "London",
-      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
-      "open_uk_roles": 2,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/okta-uk-ltd",
-      "company_url": "https://jobsdato.com/companies/okta"
     },
     {
       "name": "OneTrust Technology Limited",
@@ -4916,6 +5042,15 @@
       "company_url": "https://jobsdato.com/companies/sitemate"
     },
     {
+      "name": "Six Physio Ltd",
+      "slug": "six-physio-ltd",
+      "town": "London",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 2,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/six-physio-ltd",
+      "company_url": "https://jobsdato.com/companies/six-physio-ltd"
+    },
+    {
       "name": "Songtradr UK Limited",
       "slug": "songtradr-uk-limited",
       "town": "London",
@@ -4952,6 +5087,15 @@
       "company_url": "https://jobsdato.com/companies/squarepoint-capital"
     },
     {
+      "name": "SumUp Payments Limited",
+      "slug": "sumup-payments-limited",
+      "town": "London",
+      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
+      "open_uk_roles": 2,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/sumup-payments-limited",
+      "company_url": "https://jobsdato.com/companies/sumup"
+    },
+    {
       "name": "Supercell UK Ltd",
       "slug": "supercell-uk-ltd",
       "town": "London",
@@ -4970,15 +5114,6 @@
       "company_url": "https://jobsdato.com/companies/systemiq"
     },
     {
-      "name": "Talos Trading Solutions Limited",
-      "slug": "talos-trading-solutions-limited",
-      "town": "London",
-      "routes": "Skilled Worker",
-      "open_uk_roles": 2,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/talos-trading-solutions-limited",
-      "company_url": "https://jobsdato.com/companies/talos-trading"
-    },
-    {
       "name": "Taylor Made Golf Limited",
       "slug": "taylor-made-golf-limited",
       "town": "Basingstoke",
@@ -4995,6 +5130,15 @@
       "open_uk_roles": 2,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/temenos-uk-ltd",
       "company_url": "https://jobsdato.com/companies/temenos"
+    },
+    {
+      "name": "The Alexander Group, Inc.",
+      "slug": "the-alexander-group-inc",
+      "town": "London",
+      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
+      "open_uk_roles": 2,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/the-alexander-group-inc",
+      "company_url": "https://jobsdato.com/companies/the-alexander-group-inc"
     },
     {
       "name": "The Stepstone Group UK Ltd",
@@ -5022,15 +5166,6 @@
       "open_uk_roles": 2,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/treasury-wine-estates-emea-limited",
       "company_url": "https://jobsdato.com/companies/treasury-wine-estates"
-    },
-    {
-      "name": "TripAdvisor Ltd",
-      "slug": "tripadvisor-ltd",
-      "town": "London",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 2,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/tripadvisor-ltd",
-      "company_url": "https://jobsdato.com/companies/tripadvisor"
     },
     {
       "name": "UK-MED",
@@ -5067,6 +5202,15 @@
       "open_uk_roles": 2,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/valtech-limited",
       "company_url": "https://jobsdato.com/companies/valtech"
+    },
+    {
+      "name": "Veeva Systems UK Ltd",
+      "slug": "veeva-systems-uk-ltd",
+      "town": "London",
+      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
+      "open_uk_roles": 2,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/veeva-systems-uk-ltd",
+      "company_url": "https://jobsdato.com/companies/veeva"
     },
     {
       "name": "Veristat International Limited",
@@ -5141,15 +5285,6 @@
       "company_url": "https://jobsdato.com/companies/xometry-europe"
     },
     {
-      "name": "YouGov Plc",
-      "slug": "yougov-plc",
-      "town": "London",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 2,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/yougov-plc",
-      "company_url": "https://jobsdato.com/companies/yougov"
-    },
-    {
       "name": "Zen Educate Limited",
       "slug": "zen-educate-limited",
       "town": "London",
@@ -5202,15 +5337,6 @@
       "open_uk_roles": 1,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/28b-limited",
       "company_url": "https://jobsdato.com/companies/28b-limited"
-    },
-    {
-      "name": "accesso Technology Group",
-      "slug": "accesso-technology-group",
-      "town": "Ruscombe Business Park",
-      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
-      "open_uk_roles": 1,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/accesso-technology-group",
-      "company_url": "https://jobsdato.com/companies/accesso"
     },
     {
       "name": "Acushnet Europe Ltd",
@@ -5267,15 +5393,6 @@
       "company_url": "https://jobsdato.com/companies/all-souls-church"
     },
     {
-      "name": "Altus Group Ltd",
-      "slug": "altus-group-ltd",
-      "town": "Redditch",
-      "routes": "Skilled Worker",
-      "open_uk_roles": 1,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/altus-group-ltd",
-      "company_url": "https://jobsdato.com/companies/altus-group"
-    },
-    {
       "name": "Ameresco Limited",
       "slug": "ameresco-limited-guildford",
       "town": "Guildford",
@@ -5283,6 +5400,15 @@
       "open_uk_roles": 1,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/ameresco-limited-guildford",
       "company_url": "https://jobsdato.com/companies/ameresco"
+    },
+    {
+      "name": "Anthropic Limited",
+      "slug": "anthropic-limited",
+      "town": "London",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 1,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/anthropic-limited",
+      "company_url": "https://jobsdato.com/companies/anthropic"
     },
     {
       "name": "AnyVan Ltd",
@@ -5384,15 +5510,6 @@
       "company_url": "https://jobsdato.com/companies/astreya"
     },
     {
-      "name": "Ataccama UK Ltd.",
-      "slug": "ataccama-uk-ltd",
-      "town": "London",
-      "routes": "Skilled Worker",
-      "open_uk_roles": 1,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/ataccama-uk-ltd",
-      "company_url": "https://jobsdato.com/companies/ataccama"
-    },
-    {
       "name": "Attio Limited",
       "slug": "attio-limited",
       "town": "London",
@@ -5445,6 +5562,15 @@
       "open_uk_roles": 1,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/barings-limited",
       "company_url": "https://jobsdato.com/companies/barings"
+    },
+    {
+      "name": "Basecamp Research",
+      "slug": "basecamp-research",
+      "town": "London",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 1,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/basecamp-research",
+      "company_url": "https://jobsdato.com/companies/basecamp-research"
     },
     {
       "name": "Beam up Ltd",
@@ -5573,15 +5699,6 @@
       "company_url": "https://jobsdato.com/companies/canada-goose"
     },
     {
-      "name": "Canonical UK Limited",
-      "slug": "canonical-uk-limited",
-      "town": "London",
-      "routes": "Skilled Worker",
-      "open_uk_roles": 1,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/canonical-uk-limited",
-      "company_url": "https://jobsdato.com/companies/canonical"
-    },
-    {
       "name": "Capstone Investment Advisors (UK) LLP",
       "slug": "capstone-investment-advisors-uk-llp",
       "town": "London",
@@ -5672,6 +5789,15 @@
       "company_url": "https://jobsdato.com/companies/convera"
     },
     {
+      "name": "Core Power (UK) Ltd",
+      "slug": "core-power-uk-ltd",
+      "town": "London",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 1,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/core-power-uk-ltd",
+      "company_url": "https://jobsdato.com/companies/core-power"
+    },
+    {
       "name": "Coreweave UK Limited",
       "slug": "coreweave-uk-limited",
       "town": "London",
@@ -5753,13 +5879,13 @@
       "company_url": "https://jobsdato.com/companies/david-zwirner"
     },
     {
-      "name": "DeepL UK Limited",
-      "slug": "deepl-uk-limited",
+      "name": "DEXORY",
+      "slug": "dexory",
       "town": "London",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "routes": "Skilled Worker",
       "open_uk_roles": 1,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/deepl-uk-limited",
-      "company_url": "https://jobsdato.com/companies/deepl"
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/dexory",
+      "company_url": "https://jobsdato.com/companies/dexory"
     },
     {
       "name": "Docebo UK Limited",
@@ -5778,6 +5904,15 @@
       "open_uk_roles": 1,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/duffel-technology-ltd",
       "company_url": "https://jobsdato.com/companies/duffel"
+    },
+    {
+      "name": "Dukosi Limited",
+      "slug": "dukosi-limited",
+      "town": "Edinburgh",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 1,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/dukosi-limited",
+      "company_url": "https://jobsdato.com/companies/dukosi-ltd"
     },
     {
       "name": "Dun & Bradstreet Limited",
@@ -5861,6 +5996,15 @@
       "company_url": "https://jobsdato.com/companies/epos-now-group"
     },
     {
+      "name": "EQUALS GROUP PLC",
+      "slug": "equals-group-plc",
+      "town": "London",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 1,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/equals-group-plc",
+      "company_url": "https://jobsdato.com/companies/equals-group-plc"
+    },
+    {
       "name": "EQUATIV LTD",
       "slug": "equativ-ltd",
       "town": "Altrincham",
@@ -5895,6 +6039,24 @@
       "open_uk_roles": 1,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/everbridge-europe-limited",
       "company_url": "https://jobsdato.com/companies/everbridge"
+    },
+    {
+      "name": "EVERYMATRIX TECHNOLOGY (UK) LIMITED",
+      "slug": "everymatrix-technology-uk-limited",
+      "town": "London",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 1,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/everymatrix-technology-uk-limited",
+      "company_url": "https://jobsdato.com/companies/everymatrix"
+    },
+    {
+      "name": "Excelerate Energy Europe Ltd",
+      "slug": "excelerate-energy-europe-ltd",
+      "town": "London",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 1,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/excelerate-energy-europe-ltd",
+      "company_url": "https://jobsdato.com/companies/excelerate-energy"
     },
     {
       "name": "Farfetch UK Limited",
@@ -6041,6 +6203,15 @@
       "company_url": "https://jobsdato.com/companies/globality-inc"
     },
     {
+      "name": "GoCardless Limited",
+      "slug": "gocardless-limited",
+      "town": "London",
+      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
+      "open_uk_roles": 1,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/gocardless-limited",
+      "company_url": "https://jobsdato.com/companies/gocardless"
+    },
+    {
       "name": "Goodnotes Limited",
       "slug": "goodnotes-limited",
       "town": "London",
@@ -6066,6 +6237,15 @@
       "open_uk_roles": 1,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/google-uk-limited",
       "company_url": "https://jobsdato.com/companies/google"
+    },
+    {
+      "name": "Griffith Foods Limited",
+      "slug": "griffith-foods-limited",
+      "town": "Alfreton",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 1,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/griffith-foods-limited",
+      "company_url": "https://jobsdato.com/companies/griffith-foods"
     },
     {
       "name": "Guggenheim Securities International Ltd",
@@ -6122,6 +6302,15 @@
       "company_url": "https://jobsdato.com/companies/hagerty"
     },
     {
+      "name": "Heat Geek Technologies Ltd",
+      "slug": "heat-geek-technologies-ltd",
+      "town": "London",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 1,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/heat-geek-technologies-ltd",
+      "company_url": "https://jobsdato.com/companies/heat-geek"
+    },
+    {
       "name": "HighRadius UK Limited",
       "slug": "highradius-uk-limited",
       "town": "London",
@@ -6129,24 +6318,6 @@
       "open_uk_roles": 1,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/highradius-uk-limited",
       "company_url": "https://jobsdato.com/companies/highradius"
-    },
-    {
-      "name": "Hiverge Ltd",
-      "slug": "hiverge-ltd",
-      "town": "Cambridge",
-      "routes": "Skilled Worker",
-      "open_uk_roles": 1,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/hiverge-ltd",
-      "company_url": "https://jobsdato.com/companies/hiverge-ltd"
-    },
-    {
-      "name": "HOTEL CO 51 UK LIMITED",
-      "slug": "hotel-co-51-uk-limited",
-      "town": "Hounslow",
-      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
-      "open_uk_roles": 1,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/hotel-co-51-uk-limited",
-      "company_url": "https://jobsdato.com/companies/hotel-co-51"
     },
     {
       "name": "Ingevity UK Ltd",
@@ -6698,6 +6869,15 @@
       "company_url": "https://jobsdato.com/companies/partly"
     },
     {
+      "name": "Pax8 UK Limited",
+      "slug": "pax8-uk-limited",
+      "town": "Bristol",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 1,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/pax8-uk-limited",
+      "company_url": "https://jobsdato.com/companies/pax8"
+    },
+    {
       "name": "Pigment Global Limited",
       "slug": "pigment-global-limited",
       "town": "Cheshire",
@@ -6732,6 +6912,24 @@
       "open_uk_roles": 1,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/pluxee-uk-ltd",
       "company_url": "https://jobsdato.com/companies/pluxee"
+    },
+    {
+      "name": "Politico",
+      "slug": "politico",
+      "town": "London",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 1,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/politico",
+      "company_url": "https://jobsdato.com/companies/politico"
+    },
+    {
+      "name": "PRESCIENT HEALTHCARE GROUP (UK) LTD",
+      "slug": "prescient-healthcare-group-uk-ltd",
+      "town": "London",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 1,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/prescient-healthcare-group-uk-ltd",
+      "company_url": "https://jobsdato.com/companies/prescient-healthcare-group"
     },
     {
       "name": "Princebuild Limited",
@@ -6831,6 +7029,15 @@
       "open_uk_roles": 1,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/repligen-uk-ltd",
       "company_url": "https://jobsdato.com/companies/repligen"
+    },
+    {
+      "name": "Rezolve AI PLC",
+      "slug": "rezolve-ai-plc",
+      "town": "London",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 1,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/rezolve-ai-plc",
+      "company_url": "https://jobsdato.com/companies/rezolve-ai"
     },
     {
       "name": "Roblox UK Limited",
@@ -6959,24 +7166,6 @@
       "company_url": "https://jobsdato.com/companies/similarweb"
     },
     {
-      "name": "Smarsh Software UK Ltd",
-      "slug": "smarsh-software-uk-ltd",
-      "town": "London",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 1,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/smarsh-software-uk-ltd",
-      "company_url": "https://jobsdato.com/companies/smarsh"
-    },
-    {
-      "name": "SMARTSHEET UK LIMITED",
-      "slug": "smartsheet-uk-limited",
-      "town": "London",
-      "routes": "Skilled Worker; Global Business Mobility: Senior or Specialist Worker",
-      "open_uk_roles": 1,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/smartsheet-uk-limited",
-      "company_url": "https://jobsdato.com/companies/smartsheet"
-    },
-    {
       "name": "SOFAR SOUNDS LIMITED",
       "slug": "sofar-sounds-limited",
       "town": "London",
@@ -7058,15 +7247,6 @@
       "company_url": "https://jobsdato.com/companies/stemcell-technologies"
     },
     {
-      "name": "Sylvera Ltd",
-      "slug": "sylvera-ltd",
-      "town": "London",
-      "routes": "Skilled Worker",
-      "open_uk_roles": 1,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/sylvera-ltd",
-      "company_url": "https://jobsdato.com/companies/sylvera"
-    },
-    {
       "name": "Syndigo UK Ltd",
       "slug": "syndigo-uk-ltd",
       "town": "London",
@@ -7094,6 +7274,15 @@
       "company_url": "https://jobsdato.com/companies/take-two-interactive-software-inc"
     },
     {
+      "name": "Talos Trading Solutions Limited",
+      "slug": "talos-trading-solutions-limited",
+      "town": "London",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 1,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/talos-trading-solutions-limited",
+      "company_url": "https://jobsdato.com/companies/talos-trading"
+    },
+    {
       "name": "Tata Consultancy Services",
       "slug": "tata-consultancy-services",
       "town": "London",
@@ -7101,6 +7290,15 @@
       "open_uk_roles": 1,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/tata-consultancy-services",
       "company_url": "https://jobsdato.com/companies/tata-consultancy-services"
+    },
+    {
+      "name": "Teads Ltd",
+      "slug": "teads-ltd",
+      "town": "London",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 1,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/teads-ltd",
+      "company_url": "https://jobsdato.com/companies/teads"
     },
     {
       "name": "Techbuyer Ltd",
@@ -7175,6 +7373,15 @@
       "company_url": "https://jobsdato.com/companies/thirdfort"
     },
     {
+      "name": "THREECOLTS UK Limited",
+      "slug": "threecolts-uk-limited",
+      "town": "London",
+      "routes": "Skilled Worker",
+      "open_uk_roles": 1,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/threecolts-uk-limited",
+      "company_url": "https://jobsdato.com/companies/threecolts"
+    },
+    {
       "name": "Tipalti Europe Limited",
       "slug": "tipalti-europe-limited",
       "town": "London",
@@ -7191,15 +7398,6 @@
       "open_uk_roles": 1,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/toll-global-forwarding-group-uk-limited",
       "company_url": "https://jobsdato.com/companies/toll-global-forwarding"
-    },
-    {
-      "name": "TONIES UK LIMITED",
-      "slug": "tonies-uk-limited",
-      "town": "London",
-      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
-      "open_uk_roles": 1,
-      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/tonies-uk-limited",
-      "company_url": "https://jobsdato.com/companies/tonies"
     },
     {
       "name": "Topgolf Limited",
@@ -7263,6 +7461,15 @@
       "open_uk_roles": 1,
       "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/truelayer-limited",
       "company_url": "https://jobsdato.com/companies/truelayer"
+    },
+    {
+      "name": "Trustly UK Limited",
+      "slug": "trustly-uk-limited",
+      "town": "London",
+      "routes": "Global Business Mobility: Senior or Specialist Worker; Skilled Worker",
+      "open_uk_roles": 1,
+      "sponsor_url": "https://jobsdato.com/visa-sponsors/uk/trustly-uk-limited",
+      "company_url": "https://jobsdato.com/companies/trustly"
     },
     {
       "name": "Uniphore Technologies UK Limited",
